@@ -182,13 +182,13 @@ class HomeActivity : ComponentActivity() {
                             // Activar modo LECTOR: desactivar HCE porque estamos leyendo, no respondiendo
                             prefs.edit().putBoolean("hce_active", false).apply()
                             vm.updateHceActive(false)
-                            vm.updateShowCancelPagar(false)  // Resetear el contador
                             if (isReading) {
                                 Log.d("NFC_DEBUG", "Lector ya está activo")
                                 // Ya está en modo LECTOR, solo actualizar el estado
                                 isProcessingPayment = false
                                 val montoStr = vm.uiState.value.montoPago
                                 vm.updateStatus("Modo LECTOR activo. Acerca el teléfono para pagar S/ $montoStr")
+                                vm.updateShowCancelPagar(true)  // Mostrar botón CANCELAR
                             } else {
                                 isProcessingPayment = false
                                 startNfcReaderMode()
@@ -328,6 +328,7 @@ class HomeActivity : ComponentActivity() {
         
         // Iniciar timeout de 9 segundos solo para modo pago
         if (modoPago) {
+            viewModel?.updateShowCancelPagar(true)  // Mostrar botón CANCELAR cuando se activa modo pago
             startTimeout()
         }
     }
