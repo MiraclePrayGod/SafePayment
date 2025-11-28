@@ -1,0 +1,13 @@
+{
+  "_comment": "Este es un archivo placeholder. Debes reemplazarlo con el archivo google-services.json real de Firebase.",
+  "_instructions": [
+    "1. Ve a Firebase Console: https://console.firebase.google.com",
+    "2. Crea un nuevo proyecto o selecciona uno existente",
+    "3. Agrega una app Android con el package name: com.example.safepayment",
+    "4. Descarga el archivo google-services.json",
+    "5. Reemplaza este archivo (renómbralo a google-services.json) y colócalo en app/google-services.json",
+    "6. Activa Authentication con Email/Password",
+    "7. Activa Cloud Firestore en modo test"
+  ]
+}
+

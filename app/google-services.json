@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336047791358",
+    "project_id": "orbit1-edc41",
+    "storage_bucket": "orbit1-edc41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336047791358:android:ab1e56c844f2016bd4d9af",
+        "android_client_info": {
+          "package_name": "com.example.safepayment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDtMeQB3zwGn-izGznjm1SXD857IGY8cE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">SafePayment</string>
+    <string name="pasajero_title">Pasajero</string>
+    <string name="cobrador_title">Cobrador</string>
+    <string name="hce_service_description">Servicio de pago SafePayment</string>
+    <string name="hce_aid_group_desc">Pago con tarjeta</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="register_title">Registrarse</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="nombre">Nombre</string>
+    <string name="tipo_usuario">Tipo de Usuario</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="register_button">Registrarse</string>
+    <string name="saldo">Saldo: S/ %1$.2f</string>
+    <string name="activar_pago">ACTIVAR PAGO</string>
+    <string name="desactivar_pago">DESACTIVAR PAGO</string>
+    <string name="cobrar_button">COBRAR (S/ 1.00)</string>
+    <string name="cobro_exitoso">Cobro exitoso</string>
+    <string name="saldo_insuficiente">Saldo insuficiente</string>
+    <string name="error_nfc">Error al leer NFC</string>
+    <string name="nfc_no_disponible">NFC no disponible</string>
+    <string name="acercar_telefono">Acerca el teléfono del pasajero</string>
+</resources>
