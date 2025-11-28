@@ -1,4 +1,22 @@
-# Manual de Usuario - SafePayment
+<style>
+@page {
+    @bottom-right {
+        content: "Página " counter(page);
+    }
+}
+@media print {
+    body {
+        counter-reset: page;
+    }
+    .page-number {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        font-size: 10pt;
+        color: #666;
+    }
+}
+</style>
 
 ## Índice
 1. [Introducción](#introducción)
@@ -20,8 +38,6 @@
 13. [Cerrar Sesión](#cerrar-sesión)
 14. [Solución de Problemas](#solución-de-problemas)
 
----
-
 
 ## Introducción
 
@@ -34,8 +50,6 @@ SafePayment es una aplicación móvil que permite realizar pagos y cobros de for
 - Modo autocobro para múltiples usuarios
 - Interfaz intuitiva y moderna
 
----
-
 ## Requisitos del Sistema
 
 ### Requisitos Técnicos
@@ -43,8 +57,6 @@ SafePayment es una aplicación móvil que permite realizar pagos y cobros de for
 - **NFC habilitado** en la configuración del dispositivo
 - **Conexión a Internet** para sincronizar transacciones
 - **Android** versión compatible con la aplicación
-
----
 
 ## Primeros Pasos
 
@@ -230,8 +242,6 @@ Al abrir la aplicación por primera vez, si el NFC no está activado, aparecerá
 - La aplicación estará lista para usar todas sus funcionalidades
 - Podrás proceder a registrarte o iniciar sesión
 
----
-
 ## Pantalla de Bienvenida
 
 Al abrir la aplicación (después de activar NFC si era necesario), verás la pantalla de bienvenida con el logo y nombre de SafePayment.
@@ -275,8 +285,6 @@ La pantalla está dividida en dos tarjetas blancas sobre un fondo gris oscuro:
 2. **"Crear nueva cuenta"**: 
    - Presiona este botón si eres un nuevo usuario
    - Te llevará al formulario de registro donde podrás crear tu cuenta
-
----
 
 ## Registro de Usuario
 
@@ -360,8 +368,6 @@ Si hay algún problema durante el registro:
   - Error del servidor
 - Deberás corregir el problema e intentar nuevamente
 
----
-
 ## Inicio de Sesión
 
 Si ya tienes una cuenta, presiona "Ya tengo una cuenta" en la pantalla de bienvenida.
@@ -428,8 +434,6 @@ Si hay algún problema durante el inicio de sesión:
   - Error de conexión a Internet
   - Error del servidor
 - Deberás verificar tus credenciales e intentar nuevamente
-
----
 
 ## Pantalla Principal (Home)
 
@@ -531,8 +535,6 @@ Debajo del indicador de modo, encontrarás tres botones secundarios organizados 
 - **Funcionalidad**: Al presionarlo, cierra tu sesión actual y regresa a la pantalla de bienvenida
 - **Nota**: Deberás iniciar sesión nuevamente para usar la aplicación
 
----
-
 ## Funcionalidad de Cobrar
 
 La función de cobrar te permite recibir pagos de otros usuarios mediante NFC.
@@ -598,8 +600,6 @@ La función de cobrar te permite recibir pagos de otros usuarios mediante NFC.
 #### NFC No Activo en el Otro Dispositivo
 - **Mensaje**: (No se muestra error, simplemente no se procesa)
 - **Acción**: Asegúrate de que el otro dispositivo tenga el modo PAGAR activo
-
----
 
 ## Funcionalidad de Pagar
 
@@ -714,8 +714,6 @@ Si deseas cancelar el pago antes de acercar el dispositivo:
 - **Mensaje**: "El dispositivo receptor debe activar el modo 'Cobrar' para recibir el pago" (después de 9 segundos)
 - **Acción**: Asegúrate de que el otro dispositivo tenga el modo COBRAR activo antes de acercar
 
----
-
 ## Modo Autocobro
 
 El modo autocobro permite cobrar a múltiples usuarios de forma consecutiva sin necesidad de presionar el botón COBRAR cada vez. Es ideal para situaciones donde necesitas cobrar a varios usuarios seguidos (por ejemplo, en un transporte público o evento).
@@ -771,8 +769,6 @@ Cuando hayas terminado de cobrar a todos los usuarios:
 - **Monto fijo**: Cada cobro es de S/ 1.00 (monto fijo por defecto)
 - **Lector continuo**: El lector NFC permanece activo automáticamente después de cada cobro, listo para el siguiente usuario
 - **Notificaciones**: Aparecen mensajes de notificación para cada cobro exitoso (ej: "Cobro exitoso: S/ 1.00")
-
----
 
 ## Mis Datos
 
@@ -830,11 +826,26 @@ La pantalla "Mi Saldo" está organizada de la siguiente manera:
 > **IMAGEN REQUERIDA**: Captura de pantalla con el indicador de carga
 
 #### Sin Conexión
-- Muestra una pantalla especial indicando que no hay conexión a Internet
+- Si no hay conexión a Internet, se muestra una pantalla especial indicando que no hay conexión
+- La pantalla muestra:
+  - **Icono**: Icono de señal de red (barras de señal) en color azul claro
+  - **Título**: "Sin conexión a Internet" en negrita y color gris oscuro
+  - **Mensaje**: "No tienes conexión a Internet. Por favor, verifica tu conexión y vuelve a intentar."
+  - **Botón**: "Reintentar" (botón azul oscuro con texto blanco) para intentar nuevamente
 
-> **IMAGEN REQUERIDA**: Captura de pantalla de "Sin conexión a Internet"
+<div align="center">
+<img src="app/imagenes/Bloque11/pantalla-sin-conexion-completa.jpeg" alt="Pantalla Sin conexión a Internet" width="80%" style="max-width: 500px;">
+</div>
 
----
+*Pantalla completa mostrando el estado "Sin conexión a Internet" con el botón "Reintentar"*
+
+**Nota:** También puede aparecer como un diálogo modal sobre la pantalla actual:
+
+<div align="center">
+<img src="app/imagenes/Bloque11/dialogo-sin-conexion-modal.jpeg" alt="Diálogo Sin conexión a Internet" width="80%" style="max-width: 500px;">
+</div>
+
+*Diálogo modal mostrando el mensaje "Sin conexión a Internet" con botón "Reintentar"*
 
 ## Historial de Transacciones
 
@@ -897,11 +908,28 @@ Todas las transacciones se muestran con el monto en color verde, independienteme
 > **IMAGEN REQUERIDA**: Captura de pantalla del mensaje "No hay transacciones aún"
 
 #### Sin Conexión
-- Muestra una pantalla especial indicando que no hay conexión a Internet
+- Si no hay conexión a Internet al intentar cargar el historial, se muestra un mensaje de error
+- El mensaje puede aparecer como:
+  - **Pantalla completa**: Reemplazando toda la pantalla del historial
+  - **Diálogo modal**: Apareciendo como un diálogo sobre la pantalla del historial
 
-> **IMAGEN REQUERIDA**: Captura de pantalla de "Sin conexión a Internet" en el historial
+Ambas variantes muestran:
+- **Icono**: Icono de señal de red (barras de señal) en color azul claro
+- **Título**: "Sin conexión a Internet" en negrita y color gris oscuro
+- **Mensaje**: "No tienes conexión a Internet. Por favor, verifica tu conexión y vuelve a intentar."
+- **Botón**: "Reintentar" (botón azul oscuro con texto blanco) para intentar cargar el historial nuevamente
 
----
+<div align="center">
+<img src="app/imagenes/Bloque11/pantalla-sin-conexion-completa.jpeg" alt="Pantalla Sin conexión a Internet en Historial" width="80%" style="max-width: 500px;">
+</div>
+
+*Pantalla completa mostrando el estado "Sin conexión a Internet" al intentar cargar el historial*
+
+<div align="center">
+<img src="app/imagenes/Bloque11/dialogo-sin-conexion-modal.jpeg" alt="Diálogo Sin conexión a Internet en Historial" width="80%" style="max-width: 500px;">
+</div>
+
+*Diálogo modal mostrando el mensaje "Sin conexión a Internet" sobre la pantalla del historial*
 
 ## Cerrar Sesión
 
@@ -925,8 +953,6 @@ Para cerrar tu sesión y salir de la aplicación:
 - Al cerrar sesión, se desactivan automáticamente todos los modos NFC activos (COBRAR, PAGAR, Autocobro)
 - Debes iniciar sesión nuevamente para usar la aplicación
 - Tu información y saldo se mantienen seguros en la base de datos, solo se cierra la sesión local
-
----
 
 ## Solución de Problemas
 
@@ -1025,8 +1051,6 @@ Para cerrar tu sesión y salir de la aplicación:
 3. Reinicia la aplicación
 4. Si el problema persiste, contacta al soporte
 
----
-
 ## Consejos y Mejores Prácticas
 
 ### Para Realizar Transacciones Exitosas
@@ -1044,8 +1068,6 @@ Para cerrar tu sesión y salir de la aplicación:
 3. **Verifica transacciones**: Revisa tu historial regularmente
 4. **Reporta problemas**: Si notas transacciones sospechosas, contacta al soporte
 
----
-
 ## Glosario de Términos
 
 - **NFC (Near Field Communication)**: Tecnología de comunicación inalámbrica de corto alcance
@@ -1055,8 +1077,6 @@ Para cerrar tu sesión y salir de la aplicación:
 - **PIN**: Código de 6 dígitos usado para autenticación
 - **UID**: Identificador único del usuario
 - **Transacción**: Operación de pago o cobro realizada entre dos usuarios
-
----
 
 ## Contacto y Soporte
 
@@ -1070,17 +1090,6 @@ Si tienes problemas o preguntas que no se resuelven con este manual:
    - Mensajes de error (si los hay)
    - Capturas de pantalla (si es posible)
 
----
-
-## Actualizaciones del Manual
-
-Este manual se actualiza periódicamente para reflejar los cambios en la aplicación. Asegúrate de tener la versión más reciente.
-
-**Versión del Manual**: 1.0  
-**Fecha de última actualización**: [Fecha actual]
-
----
-
 ## Notas Finales
 
 - Todas las transacciones se registran en tiempo real
@@ -1088,8 +1097,6 @@ Este manual se actualiza periódicamente para reflejar los cambios en la aplicac
 - Los modos NFC se desactivan automáticamente después de completar una transacción
 - La aplicación requiere conexión a Internet para funcionar correctamente
 - El monto mínimo de pago es S/ 0.01 y el máximo es S/ 10,000.00
-
----
 
 **¡Gracias por usar SafePayment!**
 

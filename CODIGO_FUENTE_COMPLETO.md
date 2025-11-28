@@ -1,9 +1,3 @@
-# CÓDIGO FUENTE - SAFEPAYMENT
-
-Sistema de Pagos NFC para Android desarrollado en Kotlin con Jetpack Compose y Firebase.
-
----
-
 ## ÍNDICE
 
 - [CÓDIGO FUENTE - SAFEPAYMENT](#código-fuente---safepayment)
@@ -57,6 +51,8 @@ Sistema de Pagos NFC para Android desarrollado en Kotlin con Jetpack Compose y F
   - [NOTAS FINALES](#notas-finales)
 
 ---
+
+\pagebreak
 
 ## 1. CONFIGURACIÓN DEL PROYECTO
 
@@ -316,6 +312,8 @@ kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "ko
 
 
 ---
+
+\pagebreak
 
 ## 2. UI DE LOGIN
 
@@ -1663,6 +1661,8 @@ class LoginFormViewModelFactory(
 
 ---
 
+\pagebreak
+
 ## 3. UI HOME (ACTIVIDAD PRINCIPAL)
 
 # CÓDIGO FUENTE - UI HOME (ACTIVIDAD PRINCIPAL)
@@ -1891,6 +1891,8 @@ class HomeViewModelFactory(
 
 
 ---
+
+\pagebreak
 
 ## 4. UI PASAJERO Y COBRADOR
 
@@ -2288,6 +2290,8 @@ El código es similar a PasajeroHomeActivity pero enfocado en cobrar a pasajeros
 
 
 ---
+
+\pagebreak
 
 ## 5. UI SALDO E HISTORIAL
 # CÓDIGO FUENTE - UI SALDO E HISTORIAL
@@ -3100,6 +3104,8 @@ class HistorialTransaccionesViewModelFactory(
 
 ---
 
+\pagebreak
+
 ## 6. NFC Y SERVICIOS
 
 # CÓDIGO FUENTE - NFC Y SERVICIOS
@@ -3254,6 +3260,8 @@ class CardEmulationService : HostApduService() {
 
 
 ---
+
+\pagebreak
 
 ## 7. DATA Y MODELOS
 
@@ -3655,6 +3663,8 @@ data class Transaccion(
 
 ---
 
+\pagebreak
+
 ## 8. UTILIDADES Y COMPONENTES
 
 # CÓDIGO FUENTE - UTILIDADES Y COMPONENTES
@@ -3873,6 +3883,8 @@ class SaldoInsuficienteException : Exception("Saldo insuficiente")
 
 
 ---
+
+\pagebreak
 
 ## 9. THEME Y UI
 

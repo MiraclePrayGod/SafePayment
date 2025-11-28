@@ -1,7 +1,3 @@
-# Guía de Instalación y Ejecución - SafePayment
-
-## Para ejecutar "SafePayment"
-
 ---
 
 ## 1. Requisitos Previos
