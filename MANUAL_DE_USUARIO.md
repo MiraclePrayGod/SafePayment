@@ -72,7 +72,7 @@ La aplicación SafePayment está disponible para descarga directa desde el repos
 3. En la página de GitHub, verás el archivo `app-release.apk`
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/pagina-github-apk.jpeg" alt="Página de GitHub con el archivo app-release.apk" width="80%" style="max-width: 600px;">
+<img src="app/imagenes/DescargarAPK/pagina-github-apk.jpeg" alt="Página de GitHub con el archivo app-release.apk" width="50%" style="max-width: 350px;">
 </div>
 
 *Página de GitHub mostrando el archivo app-release.apk disponible para descarga*
@@ -84,7 +84,7 @@ La aplicación SafePayment está disponible para descarga directa desde el repos
    - Selecciona la opción **"Download"** del menú desplegable
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/pagina-github-apk.jpeg" alt="Menú de descarga en GitHub" width="80%" style="max-width: 600px;">
+<img src="app/imagenes/DescargarAPK/pagina-github-apk.jpeg" alt="Menú de descarga en GitHub" width="50%" style="max-width: 350px;">
 </div>
 
 *Página de GitHub mostrando el menú con la opción "Download" para descargar el APK*
@@ -94,7 +94,7 @@ La aplicación SafePayment está disponible para descarga directa desde el repos
 4. El archivo APK comenzará a descargarse
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/dialogo-confirmar-descarga.jpeg" alt="Diálogo de confirmación de descarga" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/DescargarAPK/dialogo-confirmar-descarga.jpeg" alt="Diálogo de confirmación de descarga" width="50%" style="max-width: 300px;">
 </div>
 
 *Diálogo de confirmación preguntando si deseas descargar "app-release.apk" (11.45 MB)*
@@ -103,7 +103,7 @@ La aplicación SafePayment está disponible para descarga directa desde el repos
 6. Verás una notificación en tu dispositivo indicando que la descarga se completó
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/notificacion-descarga-completa.jpeg" alt="Notificación de descarga completada" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/DescargarAPK/notificacion-descarga-completa.jpeg" alt="Notificación de descarga completada" width="50%" style="max-width: 300px;">
 </div>
 
 *Notificación de Android mostrando "Archivo descargado" con el botón "Abrir"*
@@ -122,7 +122,7 @@ Antes de instalar el APK, necesitas permitir que tu dispositivo instale aplicaci
 5. Activa el interruptor **"Otorgar permiso"** para permitir la instalación desde esa fuente
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/configuracion-instalar-aplicaciones-desconocidas.jpeg" alt="Configuración de instalar aplicaciones desconocidas" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/DescargarAPK/b.jpeg" alt="Configuración de instalar aplicaciones desconocidas" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla de configuración "Instalar aplic. desconocidas" mostrando Chrome con el interruptor "Otorgar permiso" activado*
@@ -132,7 +132,7 @@ Antes de instalar el APK, necesitas permitir que tu dispositivo instale aplicaci
 2. Si aparece un mensaje de Chrome indicando que no tiene permitido instalar apps desconocidas, presiona **"Configuración"**
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/dialogo-chrome-permisos-instalacion.jpeg" alt="Diálogo de Chrome sobre permisos de instalación" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/DescargarAPK/dialogo-chrome-permisos-instalacion.jpeg" alt="Diálogo de Chrome sobre permisos de instalación" width="50%" style="max-width: 300px;">
 </div>
 
 *Diálogo de Chrome indicando que necesita permisos para instalar aplicaciones desconocidas*
@@ -141,7 +141,7 @@ Antes de instalar el APK, necesitas permitir que tu dispositivo instale aplicaci
 4. Activa el interruptor para permitir que Chrome instale aplicaciones
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/configuracion-instalar-aplicaciones-desconocidas.jpeg" alt="Configuración de instalar aplicaciones desconocidas" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/DescargarAPK/configuracion-instalar-aplicaciones-desconocidas.jpeg" alt="Configuración de instalar aplicaciones desconocidas" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla de configuración "Instalar aplic. desconocidas" con el interruptor de Chrome activado*
@@ -170,7 +170,7 @@ Antes de instalar el APK, necesitas permitir que tu dispositivo instale aplicaci
 3. Presiona el botón **"Instalar"** para continuar
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/dialogo-confirmar-instalacion-safepayment.jpeg" alt="Diálogo de confirmación de instalación" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/DescargarAPK/dialogo-confirmar-instalacion-safepayment.jpeg" alt="Diálogo de confirmación de instalación" width="50%" style="max-width: 300px;">
 </div>
 
 *Diálogo preguntando "¿Deseas instalar esta app?" con el icono y nombre de SafePayment*
@@ -185,7 +185,7 @@ Antes de instalar el APK, necesitas permitir que tu dispositivo instale aplicaci
    - Presiona **"Listo"** si prefieres abrirla después desde el menú de aplicaciones
 
 <div align="center">
-<img src="app/imagenes/DescargarAPK/notificacion-app-instalada.jpeg" alt="Notificación de aplicación instalada" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/DescargarAPK/notificacion-app-instalada.jpeg" alt="Notificación de aplicación instalada" width="50%" style="max-width: 300px;">
 </div>
 
 *Notificación de Android mostrando "Se instaló la app." con botones "Listo" y "Abrir"*
@@ -211,7 +211,7 @@ Después de completar la instalación, puedes abrir la aplicación de dos formas
 Al abrir la aplicación por primera vez, si el NFC no está activado, aparecerá un diálogo informativo:
 
 <div align="center">
-<img src="app/imagenes/Bloque2/dialogo-activar-nfc.jpeg" alt="Diálogo Activar NFC" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque2/dialogo-activar-nfc.jpeg" alt="Diálogo Activar NFC" width="50%" style="max-width: 300px;">
 </div>
 
 *Diálogo "Activar NFC" que aparece automáticamente al iniciar la app por primera vez*
@@ -222,7 +222,7 @@ Al abrir la aplicación por primera vez, si el NFC no está activado, aparecerá
 3. En la pantalla de configuración "Pagos NFC y sin contacto", verás el estado actual del NFC
 
 <div align="center">
-<img src="app/imagenes/Bloque2/configuracion-nfc-desactivado.jpeg" alt="Configuración de NFC desactivado" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque2/configuracion-nfc-desactivado.jpeg" alt="Configuración de NFC desactivado" width="40%" style="max-width: 250px;">
 </div>
 
 *Pantalla de configuración mostrando NFC en estado "Desactivado"*
@@ -230,7 +230,7 @@ Al abrir la aplicación por primera vez, si el NFC no está activado, aparecerá
 4. Activa el interruptor para cambiar el estado a **"Activado"**
 
 <div align="center">
-<img src="app/imagenes/Bloque2/configuracion-nfc-activado.jpeg" alt="Configuración de Android con NFC activado" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque2/configuracion-nfc-activado.jpeg" alt="Configuración de Android con NFC activado" width="40%" style="max-width: 250px;">
 </div>
 
 *Pantalla de configuración mostrando NFC en estado "Activado" con el interruptor activo*
@@ -247,7 +247,7 @@ Al abrir la aplicación por primera vez, si el NFC no está activado, aparecerá
 Al abrir la aplicación (después de activar NFC si era necesario), verás la pantalla de bienvenida con el logo y nombre de SafePayment.
 
 <div align="center">
-<img src="app/imagenes/Bloque3/pantalla-bienvenida.jpeg" alt="Pantalla de Bienvenida de SafePayment" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque3/pantalla-bienvenida.jpeg" alt="Pantalla de Bienvenida de SafePayment" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla de bienvenida completa mostrando el logo, título y botones de acción*
@@ -293,7 +293,7 @@ Si eres un nuevo usuario, presiona "Crear nueva cuenta" en la pantalla de bienve
 Se abrirá el formulario de registro donde deberás completar tus datos:
 
 <div align="center">
-<img src="app/imagenes/Bloque4/formulario-registro-completo.jpeg" alt="Formulario de Registro completo" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque4/formulario-registro-completo.jpeg" alt="Formulario de Registro completo" width="40%" style="max-width: 250px;">
 </div>
 
 *Formulario de registro mostrando todos los campos: Nombre completo, Correo electrónico y PIN de 6 dígitos*
@@ -346,7 +346,7 @@ Cuando el registro se completa correctamente:
    - Este mensaje muestra el PIN que acabas de crear para que puedas recordarlo
 
 <div align="center">
-<img src="app/imagenes/Bloque4/registro-exitoso-mensaje.jpeg" alt="Mensaje de registro exitoso" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque4/registro-exitoso-mensaje.jpeg" alt="Mensaje de registro exitoso" width="40%" style="max-width: 250px;">
 </div>
 
 *Mensaje de notificación mostrando "Registro exitoso. Tu PIN es: 134679"*
@@ -354,7 +354,7 @@ Cuando el registro se completa correctamente:
 2. Automáticamente serás redirigido a la pantalla principal (Home) de la aplicación
 
 <div align="center">
-<img src="app/imagenes/Bloque4/pantalla-principal-despues-registro.jpeg" alt="Pantalla principal después del registro" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque4/pantalla-principal-despues-registro.jpeg" alt="Pantalla principal después del registro" width="40%" style="max-width: 250px;">
 </div>
 
 *Pantalla principal mostrando el saldo inicial (S/ 100.00) y todas las opciones disponibles*
@@ -375,7 +375,7 @@ Si ya tienes una cuenta, presiona "Ya tengo una cuenta" en la pantalla de bienve
 Se abrirá el formulario de inicio de sesión donde deberás ingresar tus credenciales:
 
 <div align="center">
-<img src="app/imagenes/Bloque5/formulario-login-completo.jpeg" alt="Formulario de Inicio de Sesión completo" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque5/formulario-login-completo.jpeg" alt="Formulario de Inicio de Sesión completo" width="50%" style="max-width: 300px;">
 </div>
 
 *Formulario de inicio de sesión mostrando el título "Iniciar Sesión", subtítulo, campo de correo electrónico y campo PIN*
@@ -420,7 +420,7 @@ Cuando las credenciales son correctas:
 2. Si son correctos, serás redirigido automáticamente a la pantalla principal (Home) de la aplicación
 
 <div align="center">
-<img src="app/imagenes/Bloque5/pantalla-principal-despues-login.jpeg" alt="Pantalla principal después del login" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque5/pantalla-principal-despues-login.jpeg" alt="Pantalla principal después del login" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla principal mostrando el saldo disponible (S/ 100.00) y todas las opciones disponibles después de iniciar sesión*
@@ -440,7 +440,7 @@ Si hay algún problema durante el inicio de sesión:
 Después de iniciar sesión, accederás a la pantalla principal donde podrás realizar todas las operaciones.
 
 <div align="center">
-<img src="app/imagenes/Bloque6/pantalla-principal-home-completa.jpeg" alt="Pantalla Principal de SafePayment" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque6/pantalla-principal-home-completa.jpeg" alt="Pantalla Principal de SafePayment" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla principal completa mostrando todos los elementos: saldo, botones de acción, indicadores y opciones del menú*
@@ -548,7 +548,7 @@ La función de cobrar te permite recibir pagos de otros usuarios mediante NFC.
 4. El estado mostrará: **"Modo TARJETA activo. Listo para ser leído y recibir cobro"**
 
 <div align="center">
-<img src="app/imagenes/Bloque7/modo-cobrar-tarjeta-activo.jpeg" alt="Modo COBRAR activo - Modo TARJETA" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque7/modo-cobrar-tarjeta-activo.jpeg" alt="Modo COBRAR activo - Modo TARJETA" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla mostrando el modo COBRAR activo: botón "CANCELAR" en verde, indicador "Modo TARJETA (HCE)" en verde, y mensaje "Listo para ser leído y recibir cobro"*
@@ -569,7 +569,7 @@ La función de cobrar te permite recibir pagos de otros usuarios mediante NFC.
 > **IMAGEN REQUERIDA**: Captura de pantalla durante el procesamiento del cobro (con indicador de carga)
 
 #### Paso 4: Confirmación
-1. Si el cobro es exitoso, aparece un mensaje: **"Cobro exitoso: S/ 1.00"**
+1. Si el cobro es exitoso, aparece un mensaje: **"Cobro exitoso: S/ [monto]"** (donde [monto] es el monto ingresado por el usuario)
 2. El saldo se actualiza automáticamente
 3. El modo se desactiva automáticamente
 4. El estado vuelve a **"Cobro completado"**
@@ -612,7 +612,7 @@ La función de pagar te permite realizar pagos a otros usuarios mediante NFC.
 2. Se abre un diálogo modal para ingresar el monto que deseas pagar
 
 <div align="center">
-<img src="app/imagenes/Bloque8/dialogo-ingresar-monto-pagar.jpeg" alt="Diálogo Ingresar monto a pagar" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque8/dialogo-ingresar-monto-pagar.jpeg" alt="Diálogo Ingresar monto a pagar" width="50%" style="max-width: 300px;">
 </div>
 
 *Diálogo "Ingresar monto a pagar" mostrando el campo de monto, validación y botones de acción*
@@ -634,7 +634,7 @@ El diálogo contiene los siguientes elementos:
   - Tarjeta gris con el texto "Monto máximo permitido: S/ 10,000.00"
 
 <div align="center">
-<img src="app/imagenes/Bloque8/dialogo-monto-maximo.jpeg" alt="Información de monto máximo" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque8/dialogo-monto-maximo.jpeg" alt="Información de monto máximo" width="50%" style="max-width: 300px;">
 </div>
 
 *Información sobre el monto máximo permitido en el diálogo*
@@ -652,7 +652,7 @@ El diálogo contiene los siguientes elementos:
 6. El estado muestra: **"Modo LECTOR activo. Acerca el teléfono para pagar S/ [monto]"** (ej: "S/ 20")
 
 <div align="center">
-<img src="app/imagenes/Bloque8/modo-pagar-lector-activo.jpeg" alt="Modo PAGAR activo - Modo LECTOR" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque8/modo-pagar-lector-activo.jpeg" alt="Modo PAGAR activo - Modo LECTOR" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla mostrando el modo PAGAR activo: botón "CANCELAR" en azul claro, indicador "Modo LECTOR" en azul, y mensaje con el monto a pagar*
@@ -691,7 +691,7 @@ Si deseas cancelar el pago antes de acercar el dispositivo:
 5. El estado muestra: **"Pago cancelado"**
 
 <div align="center">
-<img src="app/imagenes/Bloque8/pago-cancelado-inactivo.jpeg" alt="Pago cancelado - Modo Inactivo" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque8/pago-cancelado-inactivo.jpeg" alt="Pago cancelado - Modo Inactivo" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla mostrando el estado "Inactivo" con mensaje "Pago cancelado" después de cancelar el proceso de pago*
@@ -729,7 +729,7 @@ El modo autocobro permite cobrar a múltiples usuarios de forma consecutiva sin 
 6. Aparece un mensaje de notificación: "Modo autocobro activado"
 
 <div align="center">
-<img src="app/imagenes/Bloque9/modo-autocobro-activado.jpeg" alt="Modo autocobro activado" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque9/modo-autocobro-activado.jpeg" alt="Modo autocobro activado" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla mostrando el modo autocobro activado: indicador "Modo LECTOR" en azul, botón "Modo autocobro activado" con icono verde, y mensaje de instrucciones*
@@ -756,7 +756,7 @@ Cuando hayas terminado de cobrar a todos los usuarios:
 6. Aparece un mensaje de notificación: "Modo autocobro desactivado"
 
 <div align="center">
-<img src="app/imagenes/Bloque9/modo-autocobro-desactivar.jpeg" alt="Botón Desactivar autocobro" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque9/modo-autocobro-desactivar.jpeg" alt="Botón Desactivar autocobro" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla mostrando el botón "Desactivar autocobro" en estado activo, listo para ser presionado*
@@ -766,9 +766,9 @@ Cuando hayas terminado de cobrar a todos los usuarios:
 - **Cobro automático**: No necesitas presionar COBRAR para cada usuario. El sistema detecta y procesa automáticamente cada dispositivo que se acerca
 - **Cooldown**: Previene cobros duplicados al mismo usuario. Si el mismo usuario acerca su dispositivo dentro de 3 segundos, el sistema lo ignora
 - **Manejo de errores**: Los errores se manejan silenciosamente sin interrumpir el flujo. Si un dispositivo no tiene el modo COBRAR activo o hay algún error, simplemente se ignora y el lector sigue activo para el siguiente usuario
-- **Monto fijo**: Cada cobro es de S/ 1.00 (monto fijo por defecto)
+- **Monto configurable**: El monto a cobrar es ingresado por el usuario antes de activar el modo autocobro
 - **Lector continuo**: El lector NFC permanece activo automáticamente después de cada cobro, listo para el siguiente usuario
-- **Notificaciones**: Aparecen mensajes de notificación para cada cobro exitoso (ej: "Cobro exitoso: S/ 1.00")
+- **Notificaciones**: Aparecen mensajes de notificación para cada cobro exitoso mostrando el monto cobrado (ej: "Cobro exitoso: S/ [monto]")
 
 ## Mis Datos
 
@@ -781,7 +781,7 @@ La pantalla "Mis Datos" muestra información detallada de tu cuenta, saldo dispo
 3. Se abre la pantalla "Mi Saldo" con toda tu información
 
 <div align="center">
-<img src="app/imagenes/Bloque10/pantalla-mi-saldo-completa.jpeg" alt="Pantalla Mi Saldo completa" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque10/pantalla-mi-saldo-completa.jpeg" alt="Pantalla Mi Saldo completa" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla completa "Mi Saldo" mostrando el saldo disponible, información de cuenta y botón para ver historial*
@@ -834,7 +834,7 @@ La pantalla "Mi Saldo" está organizada de la siguiente manera:
   - **Botón**: "Reintentar" (botón azul oscuro con texto blanco) para intentar nuevamente
 
 <div align="center">
-<img src="app/imagenes/Bloque11/pantalla-sin-conexion-completa.jpeg" alt="Pantalla Sin conexión a Internet" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque11/pantalla-sin-conexion-completa.jpeg" alt="Pantalla Sin conexión a Internet" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla completa mostrando el estado "Sin conexión a Internet" con el botón "Reintentar"*
@@ -842,7 +842,7 @@ La pantalla "Mi Saldo" está organizada de la siguiente manera:
 **Nota:** También puede aparecer como un diálogo modal sobre la pantalla actual:
 
 <div align="center">
-<img src="app/imagenes/Bloque11/dialogo-sin-conexion-modal.jpeg" alt="Diálogo Sin conexión a Internet" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque11/dialogo-sin-conexion-modal.jpeg" alt="Diálogo Sin conexión a Internet" width="50%" style="max-width: 300px;">
 </div>
 
 *Diálogo modal mostrando el mensaje "Sin conexión a Internet" con botón "Reintentar"*
@@ -861,7 +861,7 @@ Puedes acceder al historial desde dos lugares:
 Ambos botones te llevan a la misma pantalla de historial.
 
 <div align="center">
-<img src="app/imagenes/Bloque10/historial-transacciones-completo.jpeg" alt="Historial de Transacciones completo" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque10/historial-transacciones-completo.jpeg" alt="Historial de Transacciones completo" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla completa del historial de transacciones mostrando todas las transacciones realizadas*
@@ -920,13 +920,13 @@ Ambas variantes muestran:
 - **Botón**: "Reintentar" (botón azul oscuro con texto blanco) para intentar cargar el historial nuevamente
 
 <div align="center">
-<img src="app/imagenes/Bloque11/pantalla-sin-conexion-completa.jpeg" alt="Pantalla Sin conexión a Internet en Historial" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque11/pantalla-sin-conexion-completa.jpeg" alt="Pantalla Sin conexión a Internet en Historial" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla completa mostrando el estado "Sin conexión a Internet" al intentar cargar el historial*
 
 <div align="center">
-<img src="app/imagenes/Bloque11/dialogo-sin-conexion-modal.jpeg" alt="Diálogo Sin conexión a Internet en Historial" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque11/dialogo-sin-conexion-modal.jpeg" alt="Diálogo Sin conexión a Internet en Historial" width="50%" style="max-width: 300px;">
 </div>
 
 *Diálogo modal mostrando el mensaje "Sin conexión a Internet" sobre la pantalla del historial*
@@ -944,7 +944,7 @@ Para cerrar tu sesión y salir de la aplicación:
 5. Regresas a la **pantalla de bienvenida** (la misma que viste cuando abriste la aplicación por primera vez)
 
 <div align="center">
-<img src="app/imagenes/Bloque3/pantalla-bienvenida.jpeg" alt="Pantalla de Bienvenida después de cerrar sesión" width="80%" style="max-width: 500px;">
+<img src="app/imagenes/Bloque3/pantalla-bienvenida.jpeg" alt="Pantalla de Bienvenida después de cerrar sesión" width="50%" style="max-width: 300px;">
 </div>
 
 *Pantalla de bienvenida a la que regresas después de cerrar sesión. Desde aquí puedes iniciar sesión nuevamente o crear una nueva cuenta.*

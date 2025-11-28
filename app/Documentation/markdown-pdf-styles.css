@@ -1,0 +1,49 @@
+/* Estilos personalizados para Markdown PDF - Comentarios en verde */
+
+/* Aplicar a todas las variantes posibles de highlight.js para comentarios */
+.hljs-comment,
+.hljs-quote,
+.hljs-comment *,
+code .hljs-comment,
+pre .hljs-comment,
+pre code .hljs-comment,
+pre code span.hljs-comment,
+.hljs-doctag,
+.hljs-comment.hljs,
+.hljs-comment.hljs-comment,
+span.hljs-comment,
+.hljs > .hljs-comment {
+    color: #22c55e !important;
+    font-style: normal !important;
+}
+
+/* Selector universal para cualquier elemento con clase comment */
+[class*="comment"] {
+    color: #22c55e !important;
+}
+
+/* Para bloques de código específicamente */
+pre code .hljs-comment,
+pre .hljs-comment,
+code .hljs-comment {
+    color: #22c55e !important;
+}
+
+/* Sobrescribir cualquier estilo inline que pueda tener */
+.hljs-comment {
+    color: #22c55e !important;
+}
+
+/* Aplicar también con mayor especificidad */
+body .hljs-comment,
+html .hljs-comment,
+.hljs .hljs-comment {
+    color: #22c55e !important;
+}
+
+/* Para comentarios de una línea (//) y multi-línea (/* */) */
+.hljs-comment {
+    color: #22c55e !important;
+    font-style: normal !important;
+}
+

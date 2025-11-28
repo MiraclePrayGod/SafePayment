@@ -1,8 +1,5 @@
 ## ÍNDICE
 
-- [CÓDIGO FUENTE - SAFEPAYMENT](#código-fuente---safepayment)
-  - [ÍNDICE](#índice)
-  - [1. CONFIGURACIÓN DEL PROYECTO](#1-configuración-del-proyecto)
 - [CÓDIGO FUENTE - CONFIGURACIÓN DEL PROYECTO](#código-fuente---configuración-del-proyecto)
   - [AndroidManifest.xml](#androidmanifestxml)
   - [build.gradle.kts (App)](#buildgradlekts-app)
